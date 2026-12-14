@@ -1,11 +1,15 @@
 # autolog
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/autolog-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Structured logging with auto-capture decorators. Log function arguments, return values, exceptions, and execution duration with zero configuration.
 
 ## Install
 
 ```bash
-pip install autolog
+pip install -e .
 ```
 
 ## Quick Start
